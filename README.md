@@ -197,6 +197,8 @@ I learn by building, testing, debugging, documenting, and iterating on practical
 ## 05 · Currently Exploring
 
 - **Defensive security** — translating security concepts into practical analysis and defensive tooling.
+- **Reverse engineering** — analyzing binaries, program behavior, compiled software, and low-level implementation details.
+- **Mobile application penetration testing** — assessing Android and iOS applications, their APIs, storage, authentication, and communication for security weaknesses.
 - **Network behavior** — understanding protocols, traffic, and communication between services.
 - **Go** — building efficient command-line utilities and systems-oriented tools.
 - **TypeScript** — writing clearer, safer application and backend code.
