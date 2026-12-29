@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-Defensive%20Security-B91C1C?style=flat-square" alt="Focus: defensive security" />
+  <img src="https://img.shields.io/badge/FOCUS-Cybersecurity-B91C1C?style=flat-square" alt="Focus: cybersecurity" />
   <img src="https://img.shields.io/badge/BUILD-Backend%20%26%20Systems-303642?style=flat-square" alt="Build: backend and systems" />
   <img src="https://img.shields.io/badge/Learning-LinearAlgebra-00ADD8?style=flat-square&logo=math&logoColor=white" alt="Learning LinearAlgebra" />
   <img src="https://img.shields.io/badge/EXPLORING-Assembly-3178C6?style=flat-square&logo=assembly&logoColor=white" alt="Exploring Assembly" />
@@ -169,7 +169,7 @@ I learn by building, testing, debugging, documenting, and iterating on practical
 
 <p align="center">
   <sub>LANGUAGES</sub><br />
-  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,go,rust,bash&theme=dark" alt="Python, JavaScript, TypeScript, C++, Go, Rust, and Bash" />
+  <img src="https://skillicons.dev/icons?i=python,js,cpp,go,rust,bash&theme=dark" alt="Python, JavaScript, C++, Go, Rust, and Bash" />
 </p>
 
 <p align="center">
@@ -196,13 +196,9 @@ I learn by building, testing, debugging, documenting, and iterating on practical
 
 ## 05 · Currently Exploring
 
-- **Defensive security** — translating security concepts into practical analysis and defensive tooling.
 - **Reverse engineering** — analyzing binaries, program behavior, compiled software, and low-level implementation details.
 - **Mobile application penetration testing** — assessing Android and iOS applications, their APIs, storage, authentication, and communication for security weaknesses.
-- **Network behavior** — understanding protocols, traffic, and communication between services.
 - **Go** — building efficient command-line utilities and systems-oriented tools.
-- **TypeScript** — writing clearer, safer application and backend code.
-- **Secure architecture** — strengthening validation, authentication, configuration, and failure handling.
 
 ## 06 · Engineering Principles
 
