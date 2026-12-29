@@ -76,7 +76,6 @@ I learn by building, testing, debugging, documenting, and iterating on practical
 ## 03 · Featured Projects
 
 
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -168,46 +167,32 @@ I learn by building, testing, debugging, documenting, and iterating on practical
 
 ## 04 · Technology Stack
 
-**Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+<p align="center">
+  <sub>LANGUAGES</sub><br />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,go,rust,bash&theme=dark" alt="Python, JavaScript, TypeScript, C++, Go, Rust, and Bash" />
 </p>
 
-**Frontend**
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<p align="center">
+  <sub>FRONTEND</sub><br />
+  <img src="https://skillicons.dev/icons?i=react,svelte,nextjs,html,css,tailwind&theme=dark" alt="React, Svelte, Next.js, HTML5, CSS3, and Tailwind CSS" />
 </p>
 
-**Backend & data**
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+<p align="center">
+  <sub>BACKEND & RUNTIME</sub><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" alt="Node.js, Express, and NestJS" />
 </p>
 
-**Tools & environments**
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+<p align="center">
+  <sub>DATABASES & ORM</sub><br />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,sqlite,prisma&theme=dark" alt="MongoDB, PostgreSQL, Redis, SQLite, and Prisma" />
 </p>
 
-<sub>Stack badges represent technologies I use or explore; they do not imply equal proficiency in every tool.</sub>
+<p align="center">
+  <sub>TOOLS & ENVIRONMENTS</sub><br />
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode&theme=dark" alt="Linux, Docker, Git, GitHub, and Visual Studio Code" />
+</p>
+
+<sub>Stack icons represent technologies I use or explore; they do not imply equal proficiency in every tool.</sub>
 
 ## 05 · Currently Exploring
 
